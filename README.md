@@ -12,8 +12,8 @@ In the Skills Network terminal:
 
 ```bash
 cd /home/project
-[ -d guestbook ] || git clone https://github.com/veda1406/ibm-guestbook-kubernetes-lab.git guestbook
-cd guestbook/v1/guestbook
+git clone https://github.com/veda1406/ibm-guestbook-kubernetes-lab.git guestbook-lab
+cd guestbook-lab/v1/guestbook
 ```
 
 The `v1/guestbook` folder contains the completed Dockerfile, deployment manifest, application, and web assets.
@@ -357,3 +357,4 @@ func main() {
 	n.UseHandler(r)
 	n.Run(":3000")
 }
+
